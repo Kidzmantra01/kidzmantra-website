@@ -55,6 +55,9 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 @keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
 @keyframes wig{50%{rotate:-6deg}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.gift{background:linear-gradient(90deg,#FF5C9D,#FFC93C,#2FD3B0);color:#24164A;text-align:center;font-weight:800;font-size:16px;padding:9px 16px;line-height:1.35}
+.gift a{color:#24164A;background:#fff;border-radius:999px;padding:3px 12px;margin-left:8px;text-decoration:none;display:inline-block}
+.gnote{font-size:13px;opacity:.75;margin:.6em 0 0}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -78,6 +81,7 @@ header .btn{min-height:46px;padding:8px 20px;font-size:17px}
 @media(max-width:860px){nav{order:3;width:100%;justify-content:center;margin:0 0 10px}header .btn{margin-left:auto}}
 @media(max-width:600px){nav{display:none}header .wrap{flex-wrap:nowrap}.logo{font-size:22px}}
 </style>
+<div class="gift" id="gift"><span>🎁 100 परिवार पूरे होने पर गिफ़्ट! 5 परिवारों को टुनटुन बस की छपी किताब मुफ़्त।</span><a href="#book">फ़ॉर्म भरें</a></div>
 <header><div class="wrap">
   <a class="logo" href="#top"><img src="img/logo-512.png" alt="Kidz Mantra लोगो" width="46" height="46"><span>Kidz Mantra</span></a>
   <nav><a href="#worksheets">मुफ़्त वर्कशीट</a><a href="#book">कहानी की किताब</a><a href="#game">खेल</a><a href="#parents">पेरेंट्स</a></nav>
@@ -255,6 +259,7 @@ form.sf{background:#fff;color:var(--ink);border-radius:30px;padding:26px;box-sha
     <label>स्कूल का नाम (अगर स्कूल से हैं)<input id="b_school"></label>
     <button class="btn" type="submit">प्री-बुक करें</button>
     <div class="ok" id="b_ok"></div>
+    <p class="gnote">🎁 गिफ़्ट ड्रॉ: प्री-बुकिंग फ़ॉर्म भरने वाले सभी परिवार अपने-आप ड्रॉ में शामिल हैं। चैनल के 100 सब्सक्राइबर पूरे होने पर 5 परिवार लकी ड्रॉ से चुने जाएँगे और उन्हें WhatsApp पर बताया जाएगा। किताब छपने पर मुफ़्त भेजी जाएगी (सिर्फ़ भारत में)। एक परिवार, एक एंट्री।</p>
   </form>
 </div></section>
 <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:var(--bg)"><path d="M0 0 H1440 V30 C1100 70 800 0 500 40 S100 50 0 20Z" fill="#5A3ADC"/></svg>
@@ -376,6 +381,9 @@ sf.addEventListener("submit", async e => {
 });
 // ---- language switch (Hindi / English) ----
 const EN = {
+  "🎁 100 परिवार पूरे होने पर गिफ़्ट! 5 परिवारों को टुनटुन बस की छपी किताब मुफ़्त।": "🎁 Gift at 100 families! 5 families win a free printed Tuntun Bus book.",
+  "फ़ॉर्म भरें": "Fill the form",
+  "🎁 गिफ़्ट ड्रॉ: प्री-बुकिंग फ़ॉर्म भरने वाले सभी परिवार अपने-आप ड्रॉ में शामिल हैं। चैनल के 100 सब्सक्राइबर पूरे होने पर 5 परिवार लकी ड्रॉ से चुने जाएँगे और उन्हें WhatsApp पर बताया जाएगा। किताब छपने पर मुफ़्त भेजी जाएगी (सिर्फ़ भारत में)। एक परिवार, एक एंट्री।": "🎁 Gift draw: every family that fills the pre-booking form is entered automatically. When the channel reaches 100 subscribers, 5 families will be picked by lucky draw and told on WhatsApp. The book is sent free once printed (India only). One entry per family.",
  "मुफ़्त वर्कशीट": "Free worksheets", "कहानी की किताब": "Story book", "खेल": "Game", "पेरेंट्स": "Parents", "सब्सक्राइब": "Subscribe",
  "मुफ़्त": "Free", "हर वीडियो की वर्कशीट": "a worksheet for every video", "देखो, गाओ और": "Watch, sing and", "खेल-खेल": "learn", "में सीखो!": "through play!",
  "Kidz Mantra के हर गाने और टुनटुन बस की हर कहानी की एक मुफ़्त वर्कशीट। डाउनलोड करो, प्रिंट करो और बच्चे के साथ एक्टिविटी करो।": "A free worksheet for every Kidz Mantra song and every Tuntun Bus story, in Hindi and English. Download, print and do the activity with your child.",
